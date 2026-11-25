@@ -126,6 +126,7 @@ src="https://www.facebook.com/tr?id=2348327348994034&ev=PageView&noscript=1"
   .hl-red { background: rgba(240,122,122,.12); box-shadow: 0 0 0 1px rgba(240,122,122,.18) inset; color: var(--red); }
   .em-ink { font-weight: 700; color: var(--ink); }
   .em-green { font-weight: 700; color: var(--gold-hi); }
+  .text-gold { color: var(--gold-hi); }
   .t-green {
     background: linear-gradient(100deg, var(--gold-hi), var(--gold) 45%, var(--silver) 100%);
     -webkit-background-clip: text; background-clip: text; color: transparent;
@@ -294,12 +295,21 @@ src="https://www.facebook.com/tr?id=2348327348994034&ev=PageView&noscript=1"
 
   <main>
     <section class="step" data-step="1" aria-labelledby="title-1">
-      <h1 class="h h-xl" id="title-1">Tenha uma operação de infoproduto que vende no mundo todo e que coloca R$30mil ou mais no seu bolso todo mês.</h1>
+      <div class="badge">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M10 2l2 6 6 2-6 2-2 6-2-6-6-2 6-2 2-6Z" />
+          <path d="M20 14v6m-3-3h6" />
+        </svg>
+        Implementação @boazenrique
+      </div>
+      <h1 class="h h-xl" id="title-1">Tenha uma <span class="text-gold">operação de infoproduto</span> que vende no mundo todo e que coloca <span class="text-gold">R$30mil ou mais no seu bolso</span> todo mês.</h1>
       <p class="p">Se você já possui experiência no digital e tem de R$ 5 mil ou mais de caixa para escalar, então essa implementação é pra você</p>
+      <div class="options">
         <button class="btn btn-option btn-pulse" type="button" data-go="quiz-1">
           <span>Começar Aplicação</span>
           <span class="arrow" aria-hidden="true">→</span>
         </button>
+      </div>
     </section>
 
     <section class="step" data-step="quiz-1" aria-labelledby="title-quiz-1">
