@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Implementação Low Ticket</title>
-<meta name="description" content="Em menos de 7 dias, vou te entregar uma oferta Low Ticket vendendo e com potencial de Faturar 100mil reais todos os meses." />
+<meta name="description" content="Tenha uma operação de infoproduto que vende no mundo todo e que coloca R$30mil ou mais no seu bolso todo mês." />
 <meta name="theme-color" content="#0a0b0d" />
 <!-- Meta Pixel Code -->
 <script>
@@ -268,6 +268,18 @@ src="https://www.facebook.com/tr?id=2348327348994034&ev=PageView&noscript=1"
     *, *::before { animation: none !important; transition: none !important; }
     .step.active > * { opacity: 1; transform: none; }
   }
+  .quiz-form:not([hidden]) { display: grid; gap: 12px; }
+  .quiz-form input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid currentColor;
+    border-radius: 12px;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+  }
+
+
 </style>
 </head>
 <body>
@@ -281,100 +293,122 @@ src="https://www.facebook.com/tr?id=2348327348994034&ev=PageView&noscript=1"
   </header>
 
   <main>
-    <!-- Etapa 1 — Introdução -->
-    <section class="step" data-step="1" aria-label="Introdução">
-      <p class="badge"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.8L20 10l-6.1 1.2L12 17l-1.9-5.8L4 10l6.1-1.2z"/></svg>Implementação Low Ticket</p>
-      <h1 class="h h-xl">Em menos de 7 dias, vou te entregar uma <span class="u">oferta Low Ticket</span> que fatura <span class="hl hl-green">+100mil reais todos os meses</span></h1>
+    <section class="step" data-step="1" aria-labelledby="title-1">
+      <h1 class="h h-xl" id="title-1">Tenha uma operação de infoproduto que vende no mundo todo e que coloca R$30mil ou mais no seu bolso todo mês.</h1>
+      <p class="p">Se você já possui experiência no digital e tem de R$ 5 mil ou mais de caixa para escalar, então essa implementação é pra você</p>
+        <button class="btn btn-option btn-pulse" type="button" data-go="quiz-1">
+          <span>Começar Aplicação</span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </button>
+    </section>
 
-      <p class="p">Quantas vezes você já tentou vender no digital, investiu em conhecimento, testou estratégias e mesmo assim não conseguiu construir uma operação que realmente funcionasse?</p>
-
-      <p class="p">A minha <strong class="em-ink">Implementação Low Ticket</strong> foi criada para mudar isso. Em vez de você descobrir tudo sozinho, <strong class="em-ink">eu entrego uma oferta validada, o funil e a estrutura completa de vendas em até 7 dias</strong>, para você focar no que importa: <strong class="em-ink">colocar sua operação para rodar e escalar.</strong></p>
-
-      <p class="p">Se você quer parar de tentar sozinho e começar com uma estrutura pronta, <strong class="em-ink">responda abaixo e descubra como funciona.</strong></p>
-
+    <section class="step" data-step="quiz-1" aria-labelledby="title-quiz-1">
+      <h2 class="h h-lg" id="title-quiz-1">Em qual momento você está no mercado digital?</h2>
       <div class="options">
-        <button class="btn btn-option btn-pulse" type="button" data-go="2">
-          <span>Descubra como→</span>
-          <span class="chev" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></span>
+        <button class="btn btn-option" type="button" data-go="quiz-2">
+          <span>Já rodo ofertas Low Ticket.</span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </button>
+        <button class="btn btn-option" type="button" data-go="quiz-2">
+          <span>Trabalho com afiliados ou encapsulados.</span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </button>
+        <button class="btn btn-option" type="button" data-go="quiz-2">
+          <span>Trabalho com produtos digitais em outros modelos.</span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </button>
+        <button class="btn btn-option" type="button" data-go="quiz-2">
+          <span>Trabalho com tráfego pago ou prestação de serviços.</span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </button>
+        <button class="btn btn-option" type="button" data-go="quiz-2">
+          <span>Tenho conhecimento no digital, mas atualmente não tenho uma operação rodando.</span>
+          <span class="arrow" aria-hidden="true">→</span>
         </button>
       </div>
-
-      <p class="social"><span class="dot" aria-hidden="true"></span><span>Hoje são +de 1mil alunos vendendo e +de 30 Mentorados escalando 100mil todo mês</span></p>
     </section>
 
-    <!-- Etapa 2 — Storytelling -->
-    <section class="step" data-step="2" aria-label="Storytelling">
-      <div class="spacer-lg" aria-hidden="true"></div>
-      <h2 class="h h-lg">Nos últimos meses, eu criei ofertas em <span class="em-ink">nichos totalmente inexplorado</span>, que quase ninguém do digital vende. Ofertas diretas, InfoApps com recorrência. <span class="hl hl-green">Vendendo no Brasil e em Dólar no mundo todo</span>🌎. E com elas eu lucro <span class="em-green">+de R$100.000</span> todos os meses.</h2>
-
-      <figure class="figure">
-        <img src="./img/storytelling.jpeg" alt="Resultado das ofertas" loading="lazy" />
-      </figure>
-
-      <h2 class="h h-lg">Essas fertas são únicas e vendem todo mês sem perder escala. Não compete no leilão. Eu selecionei a dedo algumas pessoas para rodar minhas ofertas, e todos que rodam tem <span class="hl hl-green">LUCRO de 20k a 50k no mês.</span></h2>
-
-      <p class="tag">Veja os resultados⬇️</p>
-
-      <div class="carousel" data-autoplay="3800">
-        <div class="car-viewport">
-          <div class="car-track">
-            <img src="./img/resultado-4.png" alt="Print de resultado de aluno 1" loading="lazy" draggable="false" />
-            <img src="./img/resultado-2.png" alt="Print de resultado de aluno 2" loading="lazy" draggable="false" />
-            <img src="./img/resultado-1.png" alt="Print de resultado de aluno 3" loading="lazy" draggable="false" />
-            <img src="./img/resultado-5.jpeg" alt="Print de resultado de aluno 4" loading="lazy" draggable="false" />
-            <img src="./img/resultado-3.jpeg" alt="Print de resultado de aluno 5" loading="lazy" draggable="false" />
-          </div>
-        </div>
-        <div class="car-nav"></div>
+    <section class="step" data-step="quiz-2" aria-labelledby="title-quiz-2">
+      <h2 class="h h-lg" id="title-quiz-2">Qual é a sua maior dificuldade para escalar no digital hoje?</h2>
+      <div class="options">
+        <button class="btn btn-option" type="button" data-go="quiz-3">
+          <span>Encontrar ofertas realmente validadas.</span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </button>
+        <button class="btn btn-option" type="button" data-go="quiz-3">
+          <span>Escalar minhas ofertas mantendo a lucratividade.</span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </button>
+        <button class="btn btn-option" type="button" data-go="quiz-3">
+          <span>Ter consistência no faturamento.</span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </button>
+        <button class="btn btn-option" type="button" data-go="quiz-3">
+          <span>Encontrar uma nova operação para aumentar meu faturamento.</span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </button>
+        <button class="btn btn-option" type="button" data-go="quiz-3">
+          <span>Não tenho tempo para construir uma operação do zero.</span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </button>
       </div>
-
-      <button class="btn btn-ink" type="button" data-go="3">QUERO SABER MAIS! <span class="arrow" aria-hidden="true">→</span></button>
-      <div class="spacer-lg" aria-hidden="true"></div>
     </section>
 
-    <!-- Etapa 3 — Entregável -->
-    <section class="step" data-step="3" aria-label="Entregável">
-      <div class="spacer-lg" aria-hidden="true"></div>
-      <div class="callout">
-        <p class="p-strong">❌Essa implementação <span class="hl hl-red">NÃO</span> é pra você que está querendo fazer uma renda extra, ou aprender a validar uma oferta no digital.</p>
+    <section class="step" data-step="quiz-3" aria-labelledby="title-quiz-3">
+      <h2 class="h h-lg" id="title-quiz-3">Qual é o seu principal objetivo para os próximos 30 dias?</h2>
+      <div class="options">
+        <button class="btn btn-option" type="button" data-go="quiz-4">
+          <span>Destravar meus resultados e vender com consistência.</span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </button>
+        <button class="btn btn-option" type="button" data-go="quiz-4">
+          <span>Superar os R$ 100 mil de faturamento mensal.</span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </button>
+        <button class="btn btn-option" type="button" data-go="quiz-4">
+          <span>Ter um acompanhamento individual para acelerar meus resultados.</span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </button>
+        <button class="btn btn-option" type="button" data-go="quiz-4">
+          <span>Conhecer novas estratégias e oportunidades.</span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </button>
+        <button class="btn btn-option" type="button" id="otherGoal" aria-expanded="false" aria-controls="otherGoalForm">
+          <span>Outro objetivo</span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </button>
       </div>
-      <div class="callout">
-        <p class="p-strong">✅É pra quem deseja construir uma operação consistente de infoproduto que vende e <span class="hl hl-green">escala 100k+ todos os meses com lucro</span>, ganhando em moeda forte, e em Dólar.</p>
-      </div>
-
-      <h2 class="h h-lg h-strong">Como vai funciona na prática?</h2>
-
-      <ul class="checklist">
-        <li><span class="ic" aria-hidden="true">✅</span><span>Eu vou te entregar toda a estrutura da oferta já pronta!</span></li>
-        <li><span class="ic" aria-hidden="true">✅</span><span>Vou te entregar os criativos validados!</span></li>
-        <li><span class="ic" aria-hidden="true">✅</span><span>Vou configurar o pixel, o produto na sua conta de anúncio, o entregável, orderbump, upsell.</span></li>
-        <li><span class="ic" aria-hidden="true">✅</span><span>Te entregar minha estrutura de tráfego pago validada pra você vender com lucro desde o primeiro dia de campanha.</span></li>
-      </ul>
-      <p class="summary">Resumindo: <span class="hl hl-green">VOU TE ENTREGAR TUDO PRONTO!</span></p>
-
-      <hr class="rule" />
-
-      <h2 class="h h-lg h-strong"><span class="hl hl-red">ISSO NÃO É MAIS UM CURSO OU MENTORIA QUALQUER!</span></h2>
-      <p class="p-strong">Eu não vou entrar em call pra te mostrar como minerar e modelar oferta usando o claude code, como usar o lovable ou como configurar um pixel na página.</p>
-
-      <h2 class="h h-lg h-strong t-green">MEU OBJETIVO É FAZER VOCÊ VIVER DO DIGITAL DE VERDADE💰</h2>
-      <p class="p-strong">Te entregando uma estrutura pronta e configurada, e ainda fazer com que você tenha resultados reais e escale todos os meses no digital.</p>
-
-      <h2 class="h h-lg h-strong">Faz sentido? É isso mesmo que você busca?</h2>
-
-      <button class="btn btn-pulse" type="button" data-go="4">SIM, É ISSO QUE EU PRECISO! <span class="arrow" aria-hidden="true">→</span></button>
-      <div class="spacer-lg" aria-hidden="true"></div>
+      <form id="otherGoalForm" class="quiz-form" hidden>
+        <label for="goal">Qual é o seu objetivo?</label>
+        <input id="goal" type="text" required pattern=".*\S.*" />
+        <button class="btn btn-option" type="submit">Continuar <span class="arrow" aria-hidden="true">→</span></button>
+      </form>
     </section>
+
+    <section class="step" data-step="quiz-4" aria-labelledby="title-quiz-4">
+      <h2 class="h h-lg" id="title-quiz-4">Se você tivesse uma das minhas ofertas já pronta, e meu acompanhamento individual para ter uma operação que lucra R$ 30 mil ou mais por mês, estaria disposto a colocar o plano em prática?</h2>
+      <div class="options">
+        <button class="btn btn-option" type="button" data-go="4">
+          <span>Quero mudar minha realidade, mas ainda estou avaliando.</span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </button>
+        <button class="btn btn-option" type="button" data-go="4">
+          <span>Estou decidido e quero começar agora.</span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </button>
+      </div>
+    </section>
+
 
     <!-- Etapa 4 — Conclusão -->
     <section class="step" data-step="4" aria-label="Conclusão">
       <div class="spacer-lg" aria-hidden="true"></div>
       <div class="spacer-lg" aria-hidden="true"></div>
-      <h2 class="h h-lg">Perfeito, hoje para investir nessa implementação, e iniciar suas primeiras campanhas <span class="u">você precisa ter de 3mil a 5mil de caixa</span></h2>
+      <h2 class="h h-lg">Perfeito, hoje para investir na implementação e no tráfego pago para iniciar suas primeiras campanhas <span class="u">você precisa ter de 3mil a 5mil de caixa</span></h2>
       <p class="p-lead">Você tem esse valor atualmente para investir em uma operação validada que vai colocar <strong class="hl hl-green">100k no seu bolso todo mês?</strong></p>
       <div class="options">
         <button class="btn btn-option btn-pulse" type="button" data-go="5">
-          <span>Sim, tenho esse valor dispónivel</span>
+          <span>Sim, tenho esse valor disponível</span>
           <span class="chev" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></span>
         </button>
       </div>
@@ -421,21 +455,22 @@ src="https://www.facebook.com/tr?id=2348327348994034&ev=PageView&noscript=1"
   const WA_URL = "https://wa.me/5531990144948?text=Ol%C3%A1%2C%20tenho%20interesse%20na%20implementa%C3%A7%C3%A3o";
   const TIMER_SECONDS = 4;
   const steps = [...document.querySelectorAll(".step")];
-  const total = steps.length;
+  const lastStep = steps.at(-1).dataset.step;
   const back = document.getElementById("back");
   const history = [];
-  let current = 0;
+  let current = null;
   let timerRaf = null;
 
   function show(n, push = true) {
     if (push && current) history.push(current);
     current = n;
-    steps.forEach(s => s.classList.toggle("active", Number(s.dataset.step) === n));
-    back.hidden = history.length === 0 || n === total;
+    steps.forEach(s => s.classList.toggle("active", s.dataset.step === n));
+    back.hidden = history.length === 0 || n === lastStep;
     window.scrollTo({ top: 0, behavior: "smooth" });
-    const active = steps[n - 1];
-    active.querySelectorAll(".carousel").forEach(c => c._sync && c._sync());
-    if (n === total) startTimer(); else stopTimer();
+    if (n === lastStep) startTimer(); else stopTimer();
+    const heading = steps.find(step => step.dataset.step === n).querySelector("h1, h2");
+    heading.tabIndex = -1;
+    if (history.length || !push) heading.focus({ preventScroll: true });
   }
 
   back.addEventListener("click", () => { if (history.length) show(history.pop(), false); });
@@ -451,7 +486,8 @@ src="https://www.facebook.com/tr?id=2348327348994034&ev=PageView&noscript=1"
       rip.style.top = (e.clientY - r.top - size / 2) + "px";
       btn.appendChild(rip);
       setTimeout(() => rip.remove(), 600);
-      setTimeout(() => show(Number(btn.dataset.go)), 220);
+      const from = current;
+      setTimeout(() => { if (current === from) show(btn.dataset.go); }, 220);
     });
   });
 
@@ -474,59 +510,20 @@ src="https://www.facebook.com/tr?id=2348327348994034&ev=PageView&noscript=1"
     timerRaf = requestAnimationFrame(tick);
   }
 
-  document.querySelectorAll(".carousel").forEach(car => {
-    const viewport = car.querySelector(".car-viewport");
-    const track = car.querySelector(".car-track");
-    const slides = [...track.children];
-    const nav = car.querySelector(".car-nav");
-    const delay = Number(car.dataset.autoplay) || 4000;
-    let i = 0, timer = null, startX = null;
-
-    const arrow = (cls, label, d) => {
-      const b = document.createElement("button");
-      b.type = "button"; b.className = "car-arrow " + cls; b.setAttribute("aria-label", label);
-      b.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="' + d + '"/></svg>';
-      viewport.appendChild(b);
-      return b;
-    };
-    arrow("prev", "Imagem anterior", "M15 18l-6-6 6-6").addEventListener("click", () => { go(i - 1); restart(); });
-    arrow("next", "Próxima imagem", "M9 18l6-6-6-6").addEventListener("click", () => { go(i + 1); restart(); });
-
-    const dots = slides.map((_, k) => {
-      const d = document.createElement("button");
-      d.type = "button"; d.className = "car-dot"; d.setAttribute("aria-label", "Ir para imagem " + (k + 1));
-      d.addEventListener("click", () => { go(k); restart(); });
-      nav.appendChild(d);
-      return d;
-    });
-
-    function fit() {
-      const img = slides[i];
-      if (img.complete && img.naturalWidth) viewport.style.height = img.getBoundingClientRect().height + "px";
-    }
-    function go(k) {
-      i = (k + slides.length) % slides.length;
-      track.style.transform = "translateX(" + (-i * 100) + "%)";
-      dots.forEach((d, n) => d.setAttribute("aria-current", n === i ? "true" : "false"));
-      fit();
-    }
-    function restart() {
-      clearInterval(timer);
-      timer = setInterval(() => { if (car.closest(".step.active")) go(i + 1); }, delay);
-    }
-    slides.forEach(img => img.addEventListener("load", fit));
-    window.addEventListener("resize", fit);
-    viewport.addEventListener("pointerdown", e => { startX = e.clientX; });
-    viewport.addEventListener("pointerup", e => {
-      if (startX === null) return;
-      const dx = e.clientX - startX; startX = null;
-      if (Math.abs(dx) > 40) { go(i + (dx < 0 ? 1 : -1)); restart(); }
-    });
-    car._sync = () => requestAnimationFrame(() => { slides.forEach(s => { s.loading = "eager"; }); fit(); });
-    go(0); restart();
+  const otherGoal = document.getElementById("otherGoal");
+  const otherGoalForm = document.getElementById("otherGoalForm");
+  otherGoal.addEventListener("click", () => {
+    otherGoal.setAttribute("aria-expanded", "true");
+    otherGoalForm.hidden = false;
+    document.getElementById("goal").focus();
+  });
+  otherGoalForm.addEventListener("submit", event => {
+    event.preventDefault();
+    show("quiz-4");
   });
 
-  show(1, false);
+
+  show("1", false);
 })();
 </script>
 </body>
